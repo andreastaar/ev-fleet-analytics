@@ -1,0 +1,9 @@
+data/raw/
+data/lake/
+data/out/
+dashboards/*.html
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+*.parquet
